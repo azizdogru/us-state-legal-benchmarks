@@ -1,40 +1,24 @@
-# US 50-State Civil & Property Legal Benchmarks (2026)
+# US Civil, Landlord-Tenant & Property Law Reference Handbook (2026)
 
-An open-source, MIT-licensed structured dataset covering all **51 US jurisdictions** (50 states + Washington, D.C.) with core civil, landlord-tenant, real-property recording, and execution benchmarks commonly needed by legaltech software, self-help workflows, and researchers.
+A plain-English consumer and self-help legal reference handbook covering key statutory deadlines and filing offices across all **51 US jurisdictions** (50 states + Washington, D.C.), including written contract statutes of limitations, small claims court dollar limits, residential security deposit return windows, real-property recording offices, and Remote Online Notarization (RON) availability.
 
-Compiled and maintained by [Legal Delivery Portal](https://legaldeliveryportal.com) — interactive 50-state statutory document builders and certified delivery workflows are available in the [Legal Delivery Portal Forms Catalog](https://legaldeliveryportal.com/forms).
-
----
-
-## Covered Fields (All 51 Jurisdictions)
-
-* **Written Contract Statute of Limitations** (`writtenContractSolYears`)
-* **Small Claims Court System & Dollar Ceiling** (`courtSystemName`, `smallClaimsLimit`)
-* **Residential Security Deposit Return Deadline** (`depositReturnDays`)
-* **Eviction Non-Payment Notice Window** (`nonPaymentNoticeDays`)
-* **Real Property Land Recording Office** (`recordingOfficeTitle`: e.g., *Town Clerk* in CT/RI/VT, *Bureau of Conveyances* in HI, *Clerk of Superior Court* in GA, *County Recorder* in CA/OH)
-* **Deed Witness Requirements & RON Authorization** (`deedWitnessRule`, `ronAuthorized`)
-* **Official State Legislature `.gov` URLs** (`legislatureSourceUrl`)
+Published as a public reference guide by [Legal Delivery Portal](https://legaldeliveryportal.com) — you can browse state-specific notice checklists and statutory forms in the [Legal Delivery Portal Forms Directory](https://legaldeliveryportal.com/forms).
 
 ---
 
-## Dataset Formats
+## Topic Guides
 
-* JSON: [`data/us-state-legal-benchmarks.json`](./data/us-state-legal-benchmarks.json)
-* CSV: [`data/us-state-legal-benchmarks.csv`](./data/us-state-legal-benchmarks.csv)
-* CommonJS / TypeScript definitions: [`index.js`](./index.js) & [`index.d.ts`](./index.d.ts)
+* [Demand Letters, Statutes of Limitations & Small Claims Court Limits](./guides/small-claims-and-demand-letters.md)
+* [Residential Security Deposit Deadlines, Deed Recording Offices & Remote Notarization](./guides/landlord-tenant-and-deed-recording.md)
 
-### Quick Usage (Node.js)
+---
 
-```js
-const { getStateBenchmarks, getRecordingOffice } = require("./index");
+## Key Highlights Across US Jurisdictions
 
-console.log(getStateBenchmarks("CT"));
-// => { smallClaimsLimit: "$5,000", recordingOfficeTitle: "Town Clerk", writtenContractSolYears: 6, ... }
-
-console.log(getRecordingOffice("HI"));
-// => "Hawaii Bureau of Conveyances"
-```
+* **Written Contract Statutes of Limitations:** Range from **3 years** (AK, DE, DC, MD, MS, NC, NH, SC) and **4 years** (CA, PA, TX) up to **10 years** (IL, IN, IA, KY, LA, MO, RI, WV, WY).
+* **Small Claims Court Dollar Ceilings:** Range from **$2,500** (Kentucky, Rhode Island) up to **$20,000** (Texas) and **$25,000** (Delaware, Tennessee).
+* **Security Deposit Return Windows:** Strict statutory timelines range from **14 days** (AK/NE/NY/SD/VT tiers) and **21 days** (CA/CT/ID/MN/WI) to **30–60 days** in other states, often with double- or treble-damage penalties for bad-faith withholding.
+* **Land Recording Offices:** Real estate deeds and lien releases are recorded locally — not at one uniform office name. Most states use a **County Recorder** or **County Clerk**, while **CT, RI, and VT** use the **Town or City Clerk**, **Hawaii** uses a single statewide **Bureau of Conveyances**, and **Georgia** records deeds with the **Clerk of Superior Court**.
 
 ---
 
@@ -98,4 +82,4 @@ console.log(getRecordingOffice("HI"));
 
 ## Disclaimer & License
 
-Released under the [MIT License](./LICENSE). This dataset is provided strictly for software engineering and informational reference and does not constitute legal advice or legal representation. Always verify local county rules or consult [Legal Delivery Portal](https://legaldeliveryportal.com/about) methodology notes before filing.
+Published under the [MIT License](./LICENSE). This handbook is provided for general informational and educational reference only and does not constitute legal advice or create an attorney-client relationship. Always verify local court rules, statutory updates, and county recording fees with official `.gov` sources or consult a licensed attorney before filing. Additional consumer document resources are available at [Legal Delivery Portal](https://legaldeliveryportal.com/about).
