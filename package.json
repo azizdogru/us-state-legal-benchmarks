@@ -1,0 +1,21 @@
+{
+  "name": "us-state-legal-benchmarks",
+  "version": "1.0.0",
+  "description": "Open-source 50-state + DC legal reference dataset: small claims limits, written contract statutes of limitations, security deposit return windows, deed recording offices, and witness/RON rules.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "homepage": "https://legaldeliveryportal.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/azizdogru/us-state-legal-benchmarks.git"
+  },
+  "keywords": [
+    "legaltech",
+    "statute-of-limitations",
+    "small-claims",
+    "security-deposit",
+    "us-law",
+    "open-data"
+  ]
+}
