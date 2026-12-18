@@ -1,0 +1,461 @@
+[
+  {
+    "Jurisdiction": "Alabama (AL)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$6,000",
+    "Deposit Return Window": "60 days",
+    "Land Recording Office": "Office of the Judge of Probate",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://alison.legislature.state.al.us/code-of-alabama"
+  },
+  {
+    "Jurisdiction": "Alaska (AK)",
+    "Written Contract SOL": "3 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "14 days (timely) or 30 days (with itemized damages)",
+    "Land Recording Office": "District Recorder's Office",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.akleg.gov/basis/statutes.asp"
+  },
+  {
+    "Jurisdiction": "Arizona (AZ)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$3,500",
+    "Deposit Return Window": "14 business days",
+    "Land Recording Office": "County Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.azleg.gov/arstitle/"
+  },
+  {
+    "Jurisdiction": "Arkansas (AR)",
+    "Written Contract SOL": "5 yrs",
+    "Small Claims Cap": "$5,000",
+    "Deposit Return Window": "60 days",
+    "Land Recording Office": "Circuit Clerk & Ex-Officio Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.arkleg.state.ar.us/"
+  },
+  {
+    "Jurisdiction": "California (CA)",
+    "Written Contract SOL": "4 yrs",
+    "Small Claims Cap": "$12,500",
+    "Deposit Return Window": "21 calendar days",
+    "Land Recording Office": "County Recorder",
+    "Remote Notarization (RON)": "Wet-Ink / Restricted",
+    "Primary Source": "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+  },
+  {
+    "Jurisdiction": "Colorado (CO)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$7,500",
+    "Deposit Return Window": "30 days (up to 60 days if expressly stated in lease)",
+    "Land Recording Office": "County Clerk and Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://leg.colorado.gov/agencies/office-legislative-legal-services/colorado-revised-statutes"
+  },
+  {
+    "Jurisdiction": "Connecticut (CT)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$5,000",
+    "Deposit Return Window": "21 days (or 15 days after receiving forwarding address)",
+    "Land Recording Office": "Town Clerk",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.cga.ct.gov/current/pub/titles.htm"
+  },
+  {
+    "Jurisdiction": "Delaware (DE)",
+    "Written Contract SOL": "3 yrs",
+    "Small Claims Cap": "$25,000",
+    "Deposit Return Window": "20 days",
+    "Land Recording Office": "County Recorder of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://delcode.delaware.gov/"
+  },
+  {
+    "Jurisdiction": "District of Columbia (DC)",
+    "Written Contract SOL": "3 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "45 days",
+    "Land Recording Office": "D.C. Recorder of Deeds (OTR)",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://code.dccouncil.gov/"
+  },
+  {
+    "Jurisdiction": "Florida (FL)",
+    "Written Contract SOL": "5 yrs",
+    "Small Claims Cap": "$8,000",
+    "Deposit Return Window": "15 days (no claim) or 30 days (certified notice of claim)",
+    "Land Recording Office": "Clerk of the Circuit Court (County Comptroller)",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "http://www.leg.state.fl.us/statutes/"
+  },
+  {
+    "Jurisdiction": "Georgia (GA)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$15,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "Clerk of Superior Court",
+    "Remote Notarization (RON)": "Wet-Ink / Restricted",
+    "Primary Source": "https://www.legis.ga.gov/"
+  },
+  {
+    "Jurisdiction": "Hawaii (HI)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$5,000",
+    "Deposit Return Window": "14 days",
+    "Land Recording Office": "Hawaii Bureau of Conveyances",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.capitol.hawaii.gov/hrscurrent/"
+  },
+  {
+    "Jurisdiction": "Idaho (ID)",
+    "Written Contract SOL": "5 yrs",
+    "Small Claims Cap": "$5,000",
+    "Deposit Return Window": "21 days (or up to 30 days if specified in lease)",
+    "Land Recording Office": "County Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://legislature.idaho.gov/statutesrules/idstat/"
+  },
+  {
+    "Jurisdiction": "Illinois (IL)",
+    "Written Contract SOL": "10 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "30 days (deductions) or 45 days (full return rules under 765 ILCS 710)",
+    "Land Recording Office": "County Recorder of Deeds / Clerk",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.ilga.gov/legislation/ilcs/ilcs.asp"
+  },
+  {
+    "Jurisdiction": "Indiana (IN)",
+    "Written Contract SOL": "10 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "45 days",
+    "Land Recording Office": "County Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://iga.in.gov/laws/2025/ic/titles/1"
+  },
+  {
+    "Jurisdiction": "Iowa (IA)",
+    "Written Contract SOL": "10 yrs",
+    "Small Claims Cap": "$6,500",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.legis.iowa.gov/law/statutory"
+  },
+  {
+    "Jurisdiction": "Kansas (KS)",
+    "Written Contract SOL": "5 yrs",
+    "Small Claims Cap": "$4,000",
+    "Deposit Return Window": "30 days (14 days after determining deductions)",
+    "Land Recording Office": "Register of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.kslegislature.gov/li/statute/"
+  },
+  {
+    "Jurisdiction": "Kentucky (KY)",
+    "Written Contract SOL": "10 yrs",
+    "Small Claims Cap": "$2,500",
+    "Deposit Return Window": "30–60 days (with written itemized notice rules)",
+    "Land Recording Office": "County Clerk",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://apps.legislature.ky.gov/law/statutes/"
+  },
+  {
+    "Jurisdiction": "Louisiana (LA)",
+    "Written Contract SOL": "10 yrs",
+    "Small Claims Cap": "$5,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "Parish Clerk of Court (Conveyance Office)",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.legis.la.gov/"
+  },
+  {
+    "Jurisdiction": "Maine (ME)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$6,000",
+    "Deposit Return Window": "30 days (21 days for tenancy at will)",
+    "Land Recording Office": "County Registry of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://legislature.maine.gov/statutes/"
+  },
+  {
+    "Jurisdiction": "Maryland (MD)",
+    "Written Contract SOL": "3 yrs",
+    "Small Claims Cap": "$5,000",
+    "Deposit Return Window": "45 days",
+    "Land Recording Office": "Clerk of the Circuit Court (Land Records)",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes"
+  },
+  {
+    "Jurisdiction": "Massachusetts (MA)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$7,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "Registry of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://malegislature.gov/Laws/GeneralLaws"
+  },
+  {
+    "Jurisdiction": "Michigan (MI)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$7,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Register of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.legislature.mi.gov/"
+  },
+  {
+    "Jurisdiction": "Minnesota (MN)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$15,000",
+    "Deposit Return Window": "21 days",
+    "Land Recording Office": "County Recorder / Registrar of Titles",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.revisor.mn.gov/statutes/"
+  },
+  {
+    "Jurisdiction": "Mississippi (MS)",
+    "Written Contract SOL": "3 yrs",
+    "Small Claims Cap": "$3,500",
+    "Deposit Return Window": "45 days",
+    "Land Recording Office": "Chancery Clerk",
+    "Remote Notarization (RON)": "Wet-Ink / Restricted",
+    "Primary Source": "https://www.legislature.ms.gov/"
+  },
+  {
+    "Jurisdiction": "Missouri (MO)",
+    "Written Contract SOL": "10 yrs",
+    "Small Claims Cap": "$5,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "Recorder of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://revisor.mo.gov/main/Home.aspx"
+  },
+  {
+    "Jurisdiction": "Montana (MT)",
+    "Written Contract SOL": "8 yrs",
+    "Small Claims Cap": "$7,000",
+    "Deposit Return Window": "10 days (no deductions) or 30 days (with itemized list)",
+    "Land Recording Office": "County Clerk and Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://leg.mt.gov/bills/mca/"
+  },
+  {
+    "Jurisdiction": "Nebraska (NE)",
+    "Written Contract SOL": "5 yrs",
+    "Small Claims Cap": "$3,900",
+    "Deposit Return Window": "14 days",
+    "Land Recording Office": "Register of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://nebraskalegislature.gov/laws/statutes.php"
+  },
+  {
+    "Jurisdiction": "Nevada (NV)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.leg.state.nv.us/NRS/"
+  },
+  {
+    "Jurisdiction": "New Hampshire (NH)",
+    "Written Contract SOL": "3 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Registry of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.gencourt.state.nh.us/rsa/html/indexes/default.html"
+  },
+  {
+    "Jurisdiction": "New Jersey (NJ)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$5,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Clerk / Register of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.njleg.state.nj.us/"
+  },
+  {
+    "Jurisdiction": "New Mexico (NM)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Clerk",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.nmlegis.gov/"
+  },
+  {
+    "Jurisdiction": "New York (NY)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "14 days",
+    "Land Recording Office": "County Clerk / NYC City Register",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.nysenate.gov/legislation/laws/CONSOLIDATED"
+  },
+  {
+    "Jurisdiction": "North Carolina (NC)",
+    "Written Contract SOL": "3 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "30 days (up to 60 days interim accounting)",
+    "Land Recording Office": "Register of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.ncleg.gov/Laws/GeneralStatutes"
+  },
+  {
+    "Jurisdiction": "North Dakota (ND)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$15,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://ndlegis.gov/general-information/north-dakota-century-code"
+  },
+  {
+    "Jurisdiction": "Ohio (OH)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$6,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://codes.ohio.gov/"
+  },
+  {
+    "Jurisdiction": "Oklahoma (OK)",
+    "Written Contract SOL": "5 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "45 days",
+    "Land Recording Office": "County Clerk",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.oklegislature.gov/"
+  },
+  {
+    "Jurisdiction": "Oregon (OR)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "31 days",
+    "Land Recording Office": "County Clerk / Recording Division",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.oregonlegislature.gov/bills_laws/Pages/ORS.aspx"
+  },
+  {
+    "Jurisdiction": "Pennsylvania (PA)",
+    "Written Contract SOL": "4 yrs",
+    "Small Claims Cap": "$12,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Recorder of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.legis.state.pa.us/"
+  },
+  {
+    "Jurisdiction": "Rhode Island (RI)",
+    "Written Contract SOL": "10 yrs",
+    "Small Claims Cap": "$2,500",
+    "Deposit Return Window": "20 days",
+    "Land Recording Office": "Town or City Clerk",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://webserver.rilegislature.gov/Statutes/"
+  },
+  {
+    "Jurisdiction": "South Carolina (SC)",
+    "Written Contract SOL": "3 yrs",
+    "Small Claims Cap": "$7,500",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "Register of Deeds / Clerk of Court",
+    "Remote Notarization (RON)": "Wet-Ink / Restricted",
+    "Primary Source": "https://www.scstatehouse.gov/code/statmast.php"
+  },
+  {
+    "Jurisdiction": "South Dakota (SD)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$12,000",
+    "Deposit Return Window": "14 days (or 45 days for itemized damages)",
+    "Land Recording Office": "Register of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://sdlegislature.gov/Statutes/Codified_Laws"
+  },
+  {
+    "Jurisdiction": "Tennessee (TN)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$25,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Register of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.capitol.tn.gov/"
+  },
+  {
+    "Jurisdiction": "Texas (TX)",
+    "Written Contract SOL": "4 yrs",
+    "Small Claims Cap": "$20,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Clerk",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://statutes.capitol.texas.gov/"
+  },
+  {
+    "Jurisdiction": "Utah (UT)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$15,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://le.utah.gov/xcode/code.html"
+  },
+  {
+    "Jurisdiction": "Vermont (VT)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$5,000",
+    "Deposit Return Window": "14 days (or 60 days for seasonal rentals)",
+    "Land Recording Office": "Town or City Clerk",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://legislature.vermont.gov/statutes/"
+  },
+  {
+    "Jurisdiction": "Virginia (VA)",
+    "Written Contract SOL": "5 yrs",
+    "Small Claims Cap": "$5,000",
+    "Deposit Return Window": "45 days",
+    "Land Recording Office": "Clerk of the Circuit Court",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://lis.virginia.gov/"
+  },
+  {
+    "Jurisdiction": "Washington (WA)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "30 days",
+    "Land Recording Office": "County Auditor / Recorder",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://app.leg.wa.gov/rcw/"
+  },
+  {
+    "Jurisdiction": "West Virginia (WV)",
+    "Written Contract SOL": "10 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "60 days (or 45 days after subsequent occupancy)",
+    "Land Recording Office": "County Clerk",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://code.wvlegislature.gov/"
+  },
+  {
+    "Jurisdiction": "Wisconsin (WI)",
+    "Written Contract SOL": "6 yrs",
+    "Small Claims Cap": "$10,000",
+    "Deposit Return Window": "21 days",
+    "Land Recording Office": "Register of Deeds",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://legis.wisconsin.gov/"
+  },
+  {
+    "Jurisdiction": "Wyoming (WY)",
+    "Written Contract SOL": "10 yrs",
+    "Small Claims Cap": "$6,000",
+    "Deposit Return Window": "30 days (or 60 days if damages exist)",
+    "Land Recording Office": "County Clerk",
+    "Remote Notarization (RON)": "Yes",
+    "Primary Source": "https://www.wyoleg.gov/StateStatutes/StatutesConstitution"
+  }
+]
